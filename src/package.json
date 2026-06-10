@@ -58,7 +58,7 @@
     "lru-cache": "^11.3.5",
     "measured-core": "^2.0.0",
     "mime-types": "^3.0.2",
-    "mongodb": "^7.1.1",
+    "mongodb": "^7.3.0",
     "mssql": "^12.5.0",
     "mysql2": "^3.22.3",
     "nano": "^11.0.5",
